@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper Scissors Pro</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🕹️ Rock Paper Scissors</h1>
+            <p>Professional Edition - Continuous Play</p>
+        </header>
+        <div class="score-board">
+            <div class="score">Player: <span id="player-score">0</span></div>
+            <div class="score">Computer: <span id="computer-score">0</span></div>
+            <button id="restart" class="btn-restart">🔄 Restart</button>
+        </div>
+        <div class="game-area">
+            <div class="choices">
+                <div class="choice-card" data-choice="rock" tabindex="0" role="button" aria-label="Rock">
+                    <span class="emoji">🪨</span>
+                    <span class="label">Rock</span>
+                </div>
+                <div class="choice-card" data-choice="paper" tabindex="0" role="button" aria-label="Paper">
+                    <span class="emoji">📄</span>
+                    <span class="label">Paper</span>
+                </div>
+                <div class="choice-card" data-choice="scissors" tabindex="0" role="button" aria-label="Scissors">
+                    <span class="emoji">✂️</span>
+                    <span class="label">Scissors</span>
+                </div>
+            </div>
+            <div class="result-display" id="result-display">
+                <div class="round-result">
+                    <div class="player-pick"><span id="player-choice-emoji"></span> Player</div>
+                    <div class="vs">VS</div>
+                    <div class="computer-pick"><span id="computer-choice-emoji"></span> Computer</div>
+                </div>
+                <div id="winner-text" class="winner-text">Choose to play!</div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
